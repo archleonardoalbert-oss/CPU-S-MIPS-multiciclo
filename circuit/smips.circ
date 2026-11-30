@@ -4735,725 +4735,6 @@ IR: Registro de instrucciones
       <a name="halign" val="left"/>
       <a name="text" val="op = 000011"/>
     </comp>
-    <comp lib="7" loc="(1200,100)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rs, rt, rd: en la instruccion son el NUMERO de un registro. En esta tabla significan el DATO guardado en ese registro."/>
-    </comp>
-    <comp lib="7" loc="(1200,120)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="inm: numero de 16 bits de la instruccion.   shamt: cuantas posiciones se desplaza.   dir: direccion de 26 bits de j y jal."/>
-    </comp>
-    <comp lib="7" loc="(1200,140)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="PC: direccion de la instruccion actual.   $ra: registro donde jal guarda el punto de regreso.   TTY: pantalla de texto de Board."/>
-    </comp>
-    <comp lib="7" loc="(1200,160)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Byte: 8 bits.   Palabra: 32 bits (4 bytes).   Los valores estan en binario; los ejemplos muestran solo los bits necesarios."/>
-    </comp>
-    <comp lib="7" loc="(1200,200)" name="Text">
-      <a name="font" val="SansSerif bold 13"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Instr."/>
-    </comp>
-    <comp lib="7" loc="(1200,240)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="CON INMEDIATO (el segundo dato esta dentro de la instruccion)"/>
-    </comp>
-    <comp lib="7" loc="(1200,260)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="addi"/>
-    </comp>
-    <comp lib="7" loc="(1200,280)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="addiu"/>
-    </comp>
-    <comp lib="7" loc="(1200,300)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="slti"/>
-    </comp>
-    <comp lib="7" loc="(1200,320)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="andi"/>
-    </comp>
-    <comp lib="7" loc="(1200,340)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="ori"/>
-    </comp>
-    <comp lib="7" loc="(1200,360)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="lui"/>
-    </comp>
-    <comp lib="7" loc="(1200,390)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="MEMORIA (d = rs + inm es la direccion)"/>
-    </comp>
-    <comp lib="7" loc="(1200,410)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="lw"/>
-    </comp>
-    <comp lib="7" loc="(1200,430)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="sw"/>
-    </comp>
-    <comp lib="7" loc="(1200,450)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="lb"/>
-    </comp>
-    <comp lib="7" loc="(1200,470)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="lbu"/>
-    </comp>
-    <comp lib="7" loc="(1200,490)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="sb"/>
-    </comp>
-    <comp lib="7" loc="(1200,520)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="SALTOS (cambian el PC)"/>
-    </comp>
-    <comp lib="7" loc="(1200,540)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="beq"/>
-    </comp>
-    <comp lib="7" loc="(1200,560)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="bne"/>
-    </comp>
-    <comp lib="7" loc="(1200,580)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="j"/>
-    </comp>
-    <comp lib="7" loc="(1200,600)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="jal"/>
-    </comp>
-    <comp lib="7" loc="(1200,630)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="ARITMETICAS Y LOGICAS (op = 000000)"/>
-    </comp>
-    <comp lib="7" loc="(1200,650)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="add"/>
-    </comp>
-    <comp lib="7" loc="(1200,670)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="addu"/>
-    </comp>
-    <comp lib="7" loc="(1200,690)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="sub"/>
-    </comp>
-    <comp lib="7" loc="(1200,70)" name="Text">
-      <a name="halign" val="left"/>
-      <a name="text" val="QUE HACE CADA INSTRUCCION"/>
-    </comp>
-    <comp lib="7" loc="(1200,710)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="and"/>
-    </comp>
-    <comp lib="7" loc="(1200,730)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="or"/>
-    </comp>
-    <comp lib="7" loc="(1200,750)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="slt"/>
-    </comp>
-    <comp lib="7" loc="(1200,770)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="sll"/>
-    </comp>
-    <comp lib="7" loc="(1200,790)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="srl"/>
-    </comp>
-    <comp lib="7" loc="(1200,820)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="SALTO POR REGISTRO (op = 000000)"/>
-    </comp>
-    <comp lib="7" loc="(1200,840)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="jr"/>
-    </comp>
-    <comp lib="7" loc="(1200,870)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="ENTORNO (op = 000000)"/>
-    </comp>
-    <comp lib="7" loc="(1200,890)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="syscall"/>
-    </comp>
-    <comp lib="7" loc="(1200,930)" name="Text">
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="CASOS ESPECIALES"/>
-    </comp>
-    <comp lib="7" loc="(1200,950)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="nop: la palabra de 32 ceros es sll $zero,$zero,0. Activa es_sll y no tiene efecto, porque $zero nunca cambia."/>
-    </comp>
-    <comp lib="7" loc="(1200,970)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Illegal: si op y funct no coinciden con ninguna fila, ninguna salida es_ se activa, Illegal vale 1 y el CPU se detiene como con $v0=1010."/>
-    </comp>
-    <comp lib="7" loc="(1270,200)" name="Text">
-      <a name="font" val="SansSerif bold 13"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Codigo"/>
-    </comp>
-    <comp lib="7" loc="(1270,260)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="001000"/>
-    </comp>
-    <comp lib="7" loc="(1270,280)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="001001"/>
-    </comp>
-    <comp lib="7" loc="(1270,300)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="001010"/>
-    </comp>
-    <comp lib="7" loc="(1270,320)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="001100"/>
-    </comp>
-    <comp lib="7" loc="(1270,340)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="001101"/>
-    </comp>
-    <comp lib="7" loc="(1270,360)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="001111"/>
-    </comp>
-    <comp lib="7" loc="(1270,410)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="100011"/>
-    </comp>
-    <comp lib="7" loc="(1270,430)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="101011"/>
-    </comp>
-    <comp lib="7" loc="(1270,450)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="100000"/>
-    </comp>
-    <comp lib="7" loc="(1270,470)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="100100"/>
-    </comp>
-    <comp lib="7" loc="(1270,490)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="101000"/>
-    </comp>
-    <comp lib="7" loc="(1270,540)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="000100"/>
-    </comp>
-    <comp lib="7" loc="(1270,560)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="000101"/>
-    </comp>
-    <comp lib="7" loc="(1270,580)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="000010"/>
-    </comp>
-    <comp lib="7" loc="(1270,600)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="000011"/>
-    </comp>
-    <comp lib="7" loc="(1270,650)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="100000"/>
-    </comp>
-    <comp lib="7" loc="(1270,670)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="100001"/>
-    </comp>
-    <comp lib="7" loc="(1270,690)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="100010"/>
-    </comp>
-    <comp lib="7" loc="(1270,710)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="100100"/>
-    </comp>
-    <comp lib="7" loc="(1270,730)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="100101"/>
-    </comp>
-    <comp lib="7" loc="(1270,750)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="101010"/>
-    </comp>
-    <comp lib="7" loc="(1270,770)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="000000"/>
-    </comp>
-    <comp lib="7" loc="(1270,790)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="000010"/>
-    </comp>
-    <comp lib="7" loc="(1270,840)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="001000"/>
-    </comp>
-    <comp lib="7" loc="(1270,890)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="001100"/>
-    </comp>
-    <comp lib="7" loc="(1370,200)" name="Text">
-      <a name="font" val="SansSerif bold 13"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Que hace"/>
-    </comp>
-    <comp lib="7" loc="(1370,260)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rt = rs + inm (inm con signo)"/>
-    </comp>
-    <comp lib="7" loc="(1370,280)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Igual que addi"/>
-    </comp>
-    <comp lib="7" loc="(1370,300)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rt = 1 si rs &lt; inm (con signo); si no, 0"/>
-    </comp>
-    <comp lib="7" loc="(1370,320)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rt = rs AND inm (inm rellenado con ceros)"/>
-    </comp>
-    <comp lib="7" loc="(1370,340)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rt = rs OR inm (inm rellenado con ceros)"/>
-    </comp>
-    <comp lib="7" loc="(1370,360)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rt = inm seguido de 16 ceros"/>
-    </comp>
-    <comp lib="7" loc="(1370,410)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rt = palabra que hay en d"/>
-    </comp>
-    <comp lib="7" loc="(1370,430)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Palabra en d = rt"/>
-    </comp>
-    <comp lib="7" loc="(1370,450)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rt = byte en d, rellenado con su bit de signo"/>
-    </comp>
-    <comp lib="7" loc="(1370,470)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rt = byte en d, rellenado con ceros"/>
-    </comp>
-    <comp lib="7" loc="(1370,490)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Byte en d = 8 bits bajos de rt"/>
-    </comp>
-    <comp lib="7" loc="(1370,540)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Si rs = rt: PC = PC + 4 + inm x 4"/>
-    </comp>
-    <comp lib="7" loc="(1370,560)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Si rs != rt: PC = PC + 4 + inm x 4"/>
-    </comp>
-    <comp lib="7" loc="(1370,580)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="PC = 4 bits altos de PC+4 | dir | 00"/>
-    </comp>
-    <comp lib="7" loc="(1370,600)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="$ra = PC + 4 y salta como j"/>
-    </comp>
-    <comp lib="7" loc="(1370,650)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rd = rs + rt"/>
-    </comp>
-    <comp lib="7" loc="(1370,670)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Igual que add"/>
-    </comp>
-    <comp lib="7" loc="(1370,690)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rd = rs - rt"/>
-    </comp>
-    <comp lib="7" loc="(1370,710)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rd = rs AND rt, bit a bit"/>
-    </comp>
-    <comp lib="7" loc="(1370,730)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rd = rs OR rt, bit a bit"/>
-    </comp>
-    <comp lib="7" loc="(1370,750)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rd = 1 si rs &lt; rt (con signo); si no, 0"/>
-    </comp>
-    <comp lib="7" loc="(1370,770)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rd = rt desplazado a la izquierda shamt veces"/>
-    </comp>
-    <comp lib="7" loc="(1370,790)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="rd = rt desplazado a la derecha; entran ceros"/>
-    </comp>
-    <comp lib="7" loc="(1370,840)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="PC = rs"/>
-    </comp>
-    <comp lib="7" loc="(1370,890)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Pide un servicio segun $v0"/>
-    </comp>
-    <comp lib="7" loc="(1720,200)" name="Text">
-      <a name="font" val="SansSerif bold 13"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Para que sirve"/>
-    </comp>
-    <comp lib="7" loc="(1720,260)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Sumar o restar una constante"/>
-    </comp>
-    <comp lib="7" loc="(1720,280)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="La genera MARS al traducir li"/>
-    </comp>
-    <comp lib="7" loc="(1720,300)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Comparar con una constante"/>
-    </comp>
-    <comp lib="7" loc="(1720,320)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Quedarse solo con algunos bits"/>
-    </comp>
-    <comp lib="7" loc="(1720,340)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Poner algunos bits a 1"/>
-    </comp>
-    <comp lib="7" loc="(1720,360)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Cargar la mitad alta de un numero grande"/>
-    </comp>
-    <comp lib="7" loc="(1720,410)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Leer un numero de memoria"/>
-    </comp>
-    <comp lib="7" loc="(1720,430)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Guardar un numero en memoria"/>
-    </comp>
-    <comp lib="7" loc="(1720,450)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Leer un byte como numero con signo"/>
-    </comp>
-    <comp lib="7" loc="(1720,470)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Leer un byte sin signo (un caracter)"/>
-    </comp>
-    <comp lib="7" loc="(1720,490)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Guardar un caracter sin tocar los otros 3 bytes"/>
-    </comp>
-    <comp lib="7" loc="(1720,540)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Condiciones: saltar si son iguales"/>
-    </comp>
-    <comp lib="7" loc="(1720,560)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Bucles: repetir mientras sean distintos"/>
-    </comp>
-    <comp lib="7" loc="(1720,580)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Saltar siempre a una etiqueta"/>
-    </comp>
-    <comp lib="7" loc="(1720,600)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Llamar a una funcion"/>
-    </comp>
-    <comp lib="7" loc="(1720,650)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Sumar dos registros"/>
-    </comp>
-    <comp lib="7" loc="(1720,670)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="La genera MARS al traducir move"/>
-    </comp>
-    <comp lib="7" loc="(1720,690)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Restar dos registros"/>
-    </comp>
-    <comp lib="7" loc="(1720,710)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Quedarse solo con algunos bits"/>
-    </comp>
-    <comp lib="7" loc="(1720,730)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Combinar los bits de dos registros"/>
-    </comp>
-    <comp lib="7" loc="(1720,750)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Comparar: es rs menor que rt?"/>
-    </comp>
-    <comp lib="7" loc="(1720,770)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Multiplicar por 2 shamt veces"/>
-    </comp>
-    <comp lib="7" loc="(1720,790)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Dividir entre 2 shamt veces"/>
-    </comp>
-    <comp lib="7" loc="(1720,840)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Volver de una funcion"/>
-    </comp>
-    <comp lib="7" loc="(1720,890)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="$v0=1011: imprimir; $v0=1010: terminar"/>
-    </comp>
-    <comp lib="7" loc="(2010,200)" name="Text">
-      <a name="font" val="SansSerif bold 13"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="Ejemplo"/>
-    </comp>
-    <comp lib="7" loc="(2010,260)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="addi $t0,$t1,2  con $t1=0101: $t0=0111"/>
-    </comp>
-    <comp lib="7" loc="(2010,280)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="li $t0,5 pasa a addiu $t0,$zero,5: $t0=0101"/>
-    </comp>
-    <comp lib="7" loc="(2010,300)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="slti $t0,$t1,3  con $t1=0001: $t0=1"/>
-    </comp>
-    <comp lib="7" loc="(2010,320)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="andi $t0,$t1,3  con $t1=0110: $t0=0010"/>
-    </comp>
-    <comp lib="7" loc="(2010,340)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="ori $t0,$t1,3  con $t1=0100: $t0=0111"/>
-    </comp>
-    <comp lib="7" loc="(2010,360)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="lui $t0,1: $t0=0000000000000001 0000000000000000"/>
-    </comp>
-    <comp lib="7" loc="(2010,410)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="lw $t0,4($t1)  con $t1=1000: copia a $t0 la palabra de 1100"/>
-    </comp>
-    <comp lib="7" loc="(2010,430)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="sw $t0,4($t1)  con $t1=1000: copia $t0 a la palabra de 1100"/>
-    </comp>
-    <comp lib="7" loc="(2010,450)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="lb con byte 11111111: $t0 = 32 unos (-1)"/>
-    </comp>
-    <comp lib="7" loc="(2010,470)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="lbu con byte 11111111: $t0 = 24 ceros y 11111111 (255)"/>
-    </comp>
-    <comp lib="7" loc="(2010,490)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="sb $t0,1($t1)  con $t1=1000: escribe solo el byte 1001"/>
-    </comp>
-    <comp lib="7" loc="(2010,540)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="PC=1000, inm=11, rs=rt: PC=11000"/>
-    </comp>
-    <comp lib="7" loc="(2010,560)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="PC=1000, inm=11, rs!=rt: PC=11000"/>
-    </comp>
-    <comp lib="7" loc="(2010,580)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="j con dir terminada en 0101: PC termina en 10100"/>
-    </comp>
-    <comp lib="7" loc="(2010,600)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="jal con PC=1000: $ra=1100"/>
-    </comp>
-    <comp lib="7" loc="(2010,650)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="add $t0,$t1,$t2  con 0101 y 0011: $t0=1000"/>
-    </comp>
-    <comp lib="7" loc="(2010,670)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="move $t0,$t1 pasa a addu $t0,$zero,$t1"/>
-    </comp>
-    <comp lib="7" loc="(2010,690)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="sub $t0,$t1,$t2  con 0101 y 0011: $t0=0010"/>
-    </comp>
-    <comp lib="7" loc="(2010,710)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="and $t0,$t1,$t2  con 0110 y 0011: $t0=0010"/>
-    </comp>
-    <comp lib="7" loc="(2010,730)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="or $t0,$t1,$t2  con 0110 y 0011: $t0=0111"/>
-    </comp>
-    <comp lib="7" loc="(2010,750)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="slt con rs = 32 unos (-1) y rt=0001: rd=1"/>
-    </comp>
-    <comp lib="7" loc="(2010,770)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="sll $t0,$t1,2  con $t1=0101: $t0=10100"/>
-    </comp>
-    <comp lib="7" loc="(2010,790)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="srl $t0,$t1,2  con $t1=10100: $t0=00101"/>
-    </comp>
-    <comp lib="7" loc="(2010,840)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="jr $ra  con $ra=1100: PC=1100"/>
-    </comp>
-    <comp lib="7" loc="(2010,890)" name="Text">
-      <a name="font" val="SansSerif plain 12"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="$v0=1011 y $a0=1000001: imprime A en el TTY"/>
-    </comp>
     <comp lib="7" loc="(490,150)" name="Text">
       <a name="font" val="SansSerif plain 11"/>
       <a name="halign" val="left"/>
@@ -5882,158 +5163,158 @@ IR: Registro de instrucciones
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <appear>
-        <rect height="3" stroke="none" width="10" x="50" y="59"/>
-        <polyline fill="none" points="61,56 68,60 61,64" stroke="#000000" stroke-width="2"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="73" y="64">CLK</text>
-        <rect height="3" stroke="none" width="10" x="50" y="79"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="84">RESET</text>
-        <rect height="3" stroke="none" width="10" x="50" y="99"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="104">es_add</text>
-        <rect height="3" stroke="none" width="10" x="50" y="119"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="124">es_addu</text>
-        <rect height="3" stroke="none" width="10" x="50" y="139"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="144">es_sub</text>
-        <rect height="3" stroke="none" width="10" x="50" y="159"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="164">es_and</text>
-        <rect height="3" stroke="none" width="10" x="50" y="179"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="184">es_or</text>
-        <rect height="3" stroke="none" width="10" x="50" y="199"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="204">es_slt</text>
-        <rect height="3" stroke="none" width="10" x="50" y="219"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="224">es_sll</text>
-        <rect height="3" stroke="none" width="10" x="50" y="239"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="244">es_srl</text>
-        <rect height="3" stroke="none" width="10" x="50" y="259"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="264">es_jr</text>
-        <rect height="3" stroke="none" width="10" x="50" y="279"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="284">es_syscall</text>
-        <rect height="3" stroke="none" width="10" x="50" y="299"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="304">es_addi</text>
-        <rect height="3" stroke="none" width="10" x="50" y="319"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="324">es_addiu</text>
-        <rect height="3" stroke="none" width="10" x="50" y="339"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="344">es_slti</text>
-        <rect height="3" stroke="none" width="10" x="50" y="359"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="364">es_andi</text>
-        <rect height="3" stroke="none" width="10" x="50" y="379"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="384">es_ori</text>
-        <rect height="3" stroke="none" width="10" x="50" y="399"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="404">es_lui</text>
-        <rect height="3" stroke="none" width="10" x="50" y="419"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="424">es_lw</text>
-        <rect height="3" stroke="none" width="10" x="50" y="439"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="444">es_lb</text>
-        <rect height="3" stroke="none" width="10" x="50" y="459"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="464">es_lbu</text>
-        <rect height="3" stroke="none" width="10" x="50" y="479"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="484">es_sw</text>
-        <rect height="3" stroke="none" width="10" x="50" y="499"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="504">es_sb</text>
-        <rect height="3" stroke="none" width="10" x="50" y="519"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="524">es_beq</text>
-        <rect height="3" stroke="none" width="10" x="50" y="539"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="544">es_bne</text>
-        <rect height="3" stroke="none" width="10" x="50" y="559"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="564">es_j</text>
-        <rect height="3" stroke="none" width="10" x="50" y="579"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="584">es_jal</text>
-        <rect height="3" stroke="none" width="10" x="50" y="599"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="604">Illegal</text>
-        <rect height="3" stroke="none" width="10" x="50" y="619"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="624">V0_10</text>
-        <rect height="3" stroke="none" width="10" x="50" y="639"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="644">V0_11</text>
-        <rect height="3" stroke="none" width="10" x="260" y="59"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="64">IR_Write</text>
-        <rect height="3" stroke="none" width="10" x="260" y="79"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="84">PC_Write</text>
-        <rect height="3" stroke="none" width="10" x="260" y="99"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="104">Branch_EQ</text>
-        <rect height="3" stroke="none" width="10" x="260" y="119"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="124">Branch_NE</text>
-        <rect height="4" stroke="none" width="10" x="260" y="138"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="144">PC_Src</text>
-        <rect height="3" stroke="none" width="10" x="260" y="159"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="164">IorD</text>
-        <rect height="3" stroke="none" width="10" x="260" y="179"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="184">MEM_WE</text>
-        <rect height="3" stroke="none" width="10" x="260" y="199"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="204">Store_Byte</text>
-        <rect height="3" stroke="none" width="10" x="260" y="219"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="224">Load_Byte</text>
-        <rect height="3" stroke="none" width="10" x="260" y="239"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="244">Load_Unsi...</text>
-        <rect height="4" stroke="none" width="10" x="260" y="258"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="264">ALU_SrcA</text>
-        <rect height="4" stroke="none" width="10" x="260" y="278"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="284">ALU_SrcB</text>
-        <rect height="4" stroke="none" width="10" x="260" y="298"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="304">ALU_Op</text>
-        <rect height="3" stroke="none" width="10" x="260" y="319"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="324">Reg_Write</text>
-        <rect height="4" stroke="none" width="10" x="260" y="338"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="344">Reg_Dst</text>
-        <rect height="4" stroke="none" width="10" x="260" y="358"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="364">Mem_To_Reg</text>
-        <rect height="3" stroke="none" width="10" x="260" y="379"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="384">Syscall_Regs</text>
-        <rect height="3" stroke="none" width="10" x="260" y="399"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="404">TTY_WE</text>
-        <rect height="3" stroke="none" width="10" x="260" y="419"/>
-        <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="424">HALT</text>
-        <rect height="20" stroke="none" width="200" x="60" y="650"/>
-        <rect fill="none" height="620" stroke="#000000" stroke-width="2" width="200" x="60" y="50"/>
-        <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="160" y="664">Control_Unit</text>
-        <circ-port dir="in" pin="1220,150" x="50" y="60"/>
-        <circ-port dir="in" pin="1590,150" x="50" y="80"/>
-        <circ-port dir="in" pin="180,160" x="50" y="100"/>
-        <circ-port dir="in" pin="180,190" x="50" y="120"/>
-        <circ-port dir="in" pin="180,220" x="50" y="140"/>
-        <circ-port dir="in" pin="180,250" x="50" y="160"/>
-        <circ-port dir="in" pin="180,280" x="50" y="180"/>
-        <circ-port dir="in" pin="180,310" x="50" y="200"/>
-        <circ-port dir="in" pin="180,340" x="50" y="220"/>
-        <circ-port dir="in" pin="180,370" x="50" y="240"/>
-        <circ-port dir="in" pin="180,400" x="50" y="260"/>
-        <circ-port dir="in" pin="180,430" x="50" y="280"/>
-        <circ-port dir="in" pin="180,460" x="50" y="300"/>
-        <circ-port dir="in" pin="180,490" x="50" y="320"/>
-        <circ-port dir="in" pin="180,520" x="50" y="340"/>
-        <circ-port dir="in" pin="180,550" x="50" y="360"/>
-        <circ-port dir="in" pin="180,580" x="50" y="380"/>
-        <circ-port dir="in" pin="180,610" x="50" y="400"/>
-        <circ-port dir="in" pin="180,640" x="50" y="420"/>
-        <circ-port dir="in" pin="180,670" x="50" y="440"/>
-        <circ-port dir="in" pin="180,700" x="50" y="460"/>
-        <circ-port dir="in" pin="180,730" x="50" y="480"/>
-        <circ-port dir="in" pin="180,760" x="50" y="500"/>
-        <circ-port dir="in" pin="180,790" x="50" y="520"/>
-        <circ-port dir="in" pin="180,820" x="50" y="540"/>
-        <circ-port dir="in" pin="180,850" x="50" y="560"/>
-        <circ-port dir="in" pin="180,880" x="50" y="580"/>
-        <circ-port dir="in" pin="180,910" x="50" y="600"/>
-        <circ-port dir="in" pin="180,940" x="50" y="620"/>
-        <circ-port dir="in" pin="180,970" x="50" y="640"/>
-        <circ-port dir="out" pin="2530,230" x="270" y="60"/>
-        <circ-port dir="out" pin="2530,1040" x="270" y="80"/>
-        <circ-port dir="out" pin="2530,870" x="270" y="100"/>
-        <circ-port dir="out" pin="2530,950" x="270" y="120"/>
-        <circ-port dir="out" pin="2530,1210" x="270" y="140"/>
-        <circ-port dir="out" pin="2530,610" x="270" y="160"/>
-        <circ-port dir="out" pin="2530,270" x="270" y="180"/>
-        <circ-port dir="out" pin="2530,390" x="270" y="200"/>
-        <circ-port dir="out" pin="2530,690" x="270" y="220"/>
-        <circ-port dir="out" pin="2530,430" x="270" y="240"/>
-        <circ-port dir="out" pin="2530,1310" x="270" y="260"/>
-        <circ-port dir="out" pin="2530,1450" x="270" y="280"/>
-        <circ-port dir="out" pin="2530,1640" x="270" y="300"/>
-        <circ-port dir="out" pin="2530,780" x="270" y="320"/>
-        <circ-port dir="out" pin="2530,1810" x="270" y="340"/>
-        <circ-port dir="out" pin="2530,1910" x="270" y="360"/>
-        <circ-port dir="out" pin="2530,470" x="270" y="380"/>
-        <circ-port dir="out" pin="2530,310" x="270" y="400"/>
-        <circ-port dir="out" pin="2530,350" x="270" y="420"/>
-        <circ-anchor facing="east" x="270" y="60"/>
+      <rect height="3" stroke="none" width="10" x="50" y="59"/>
+      <polyline fill="none" points="61,56 68,60 61,64" stroke="#000000" stroke-width="2"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="73" y="64">CLK</text>
+      <rect height="3" stroke="none" width="10" x="50" y="79"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="84">RESET</text>
+      <rect height="3" stroke="none" width="10" x="50" y="99"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="104">es_add</text>
+      <rect height="3" stroke="none" width="10" x="50" y="119"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="124">es_addu</text>
+      <rect height="3" stroke="none" width="10" x="50" y="139"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="144">es_sub</text>
+      <rect height="3" stroke="none" width="10" x="50" y="159"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="164">es_and</text>
+      <rect height="3" stroke="none" width="10" x="50" y="179"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="184">es_or</text>
+      <rect height="3" stroke="none" width="10" x="50" y="199"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="204">es_slt</text>
+      <rect height="3" stroke="none" width="10" x="50" y="219"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="224">es_sll</text>
+      <rect height="3" stroke="none" width="10" x="50" y="239"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="244">es_srl</text>
+      <rect height="3" stroke="none" width="10" x="50" y="259"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="264">es_jr</text>
+      <rect height="3" stroke="none" width="10" x="50" y="279"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="284">es_syscall</text>
+      <rect height="3" stroke="none" width="10" x="50" y="299"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="304">es_addi</text>
+      <rect height="3" stroke="none" width="10" x="50" y="319"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="324">es_addiu</text>
+      <rect height="3" stroke="none" width="10" x="50" y="339"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="344">es_slti</text>
+      <rect height="3" stroke="none" width="10" x="50" y="359"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="364">es_andi</text>
+      <rect height="3" stroke="none" width="10" x="50" y="379"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="384">es_ori</text>
+      <rect height="3" stroke="none" width="10" x="50" y="399"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="404">es_lui</text>
+      <rect height="3" stroke="none" width="10" x="50" y="419"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="424">es_lw</text>
+      <rect height="3" stroke="none" width="10" x="50" y="439"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="444">es_lb</text>
+      <rect height="3" stroke="none" width="10" x="50" y="459"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="464">es_lbu</text>
+      <rect height="3" stroke="none" width="10" x="50" y="479"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="484">es_sw</text>
+      <rect height="3" stroke="none" width="10" x="50" y="499"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="504">es_sb</text>
+      <rect height="3" stroke="none" width="10" x="50" y="519"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="524">es_beq</text>
+      <rect height="3" stroke="none" width="10" x="50" y="539"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="544">es_bne</text>
+      <rect height="3" stroke="none" width="10" x="50" y="559"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="564">es_j</text>
+      <rect height="3" stroke="none" width="10" x="50" y="579"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="584">es_jal</text>
+      <rect height="3" stroke="none" width="10" x="50" y="599"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="604">Illegal</text>
+      <rect height="3" stroke="none" width="10" x="50" y="619"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="624">V0_10</text>
+      <rect height="3" stroke="none" width="10" x="50" y="639"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="644">V0_11</text>
+      <rect height="3" stroke="none" width="10" x="260" y="59"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="64">IR_Write</text>
+      <rect height="3" stroke="none" width="10" x="260" y="79"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="84">PC_Write</text>
+      <rect height="3" stroke="none" width="10" x="260" y="99"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="104">Branch_EQ</text>
+      <rect height="3" stroke="none" width="10" x="260" y="119"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="124">Branch_NE</text>
+      <rect height="4" stroke="none" width="10" x="260" y="138"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="144">PC_Src</text>
+      <rect height="3" stroke="none" width="10" x="260" y="159"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="164">IorD</text>
+      <rect height="3" stroke="none" width="10" x="260" y="179"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="184">MEM_WE</text>
+      <rect height="3" stroke="none" width="10" x="260" y="199"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="204">Store_Byte</text>
+      <rect height="3" stroke="none" width="10" x="260" y="219"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="224">Load_Byte</text>
+      <rect height="3" stroke="none" width="10" x="260" y="239"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="244">Load_Unsi...</text>
+      <rect height="4" stroke="none" width="10" x="260" y="258"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="264">ALU_SrcA</text>
+      <rect height="4" stroke="none" width="10" x="260" y="278"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="284">ALU_SrcB</text>
+      <rect height="4" stroke="none" width="10" x="260" y="298"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="304">ALU_Op</text>
+      <rect height="3" stroke="none" width="10" x="260" y="319"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="324">Reg_Write</text>
+      <rect height="4" stroke="none" width="10" x="260" y="338"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="344">Reg_Dst</text>
+      <rect height="4" stroke="none" width="10" x="260" y="358"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="364">Mem_To_Reg</text>
+      <rect height="3" stroke="none" width="10" x="260" y="379"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="384">Syscall_Regs</text>
+      <rect height="3" stroke="none" width="10" x="260" y="399"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="404">TTY_WE</text>
+      <rect height="3" stroke="none" width="10" x="260" y="419"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="424">HALT</text>
+      <rect height="20" stroke="none" width="200" x="60" y="650"/>
+      <rect fill="none" height="620" stroke="#000000" stroke-width="2" width="200" x="60" y="50"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="160" y="664">Control_Unit</text>
+      <circ-anchor facing="east" x="270" y="60"/>
+      <circ-port dir="in" pin="1220,150" x="50" y="60"/>
+      <circ-port dir="in" pin="1590,150" x="50" y="80"/>
+      <circ-port dir="in" pin="180,160" x="50" y="100"/>
+      <circ-port dir="in" pin="180,190" x="50" y="120"/>
+      <circ-port dir="in" pin="180,220" x="50" y="140"/>
+      <circ-port dir="in" pin="180,250" x="50" y="160"/>
+      <circ-port dir="in" pin="180,280" x="50" y="180"/>
+      <circ-port dir="in" pin="180,310" x="50" y="200"/>
+      <circ-port dir="in" pin="180,340" x="50" y="220"/>
+      <circ-port dir="in" pin="180,370" x="50" y="240"/>
+      <circ-port dir="in" pin="180,400" x="50" y="260"/>
+      <circ-port dir="in" pin="180,430" x="50" y="280"/>
+      <circ-port dir="in" pin="180,460" x="50" y="300"/>
+      <circ-port dir="in" pin="180,490" x="50" y="320"/>
+      <circ-port dir="in" pin="180,520" x="50" y="340"/>
+      <circ-port dir="in" pin="180,550" x="50" y="360"/>
+      <circ-port dir="in" pin="180,580" x="50" y="380"/>
+      <circ-port dir="in" pin="180,610" x="50" y="400"/>
+      <circ-port dir="in" pin="180,640" x="50" y="420"/>
+      <circ-port dir="in" pin="180,670" x="50" y="440"/>
+      <circ-port dir="in" pin="180,700" x="50" y="460"/>
+      <circ-port dir="in" pin="180,730" x="50" y="480"/>
+      <circ-port dir="in" pin="180,760" x="50" y="500"/>
+      <circ-port dir="in" pin="180,790" x="50" y="520"/>
+      <circ-port dir="in" pin="180,820" x="50" y="540"/>
+      <circ-port dir="in" pin="180,850" x="50" y="560"/>
+      <circ-port dir="in" pin="180,880" x="50" y="580"/>
+      <circ-port dir="in" pin="180,910" x="50" y="600"/>
+      <circ-port dir="in" pin="180,940" x="50" y="620"/>
+      <circ-port dir="in" pin="180,970" x="50" y="640"/>
+      <circ-port dir="out" pin="2530,1040" x="270" y="80"/>
+      <circ-port dir="out" pin="2530,1210" x="270" y="140"/>
+      <circ-port dir="out" pin="2530,1310" x="270" y="260"/>
+      <circ-port dir="out" pin="2530,1450" x="270" y="280"/>
+      <circ-port dir="out" pin="2530,1640" x="270" y="300"/>
+      <circ-port dir="out" pin="2530,1810" x="270" y="340"/>
+      <circ-port dir="out" pin="2530,1910" x="270" y="360"/>
+      <circ-port dir="out" pin="2530,230" x="270" y="60"/>
+      <circ-port dir="out" pin="2530,270" x="270" y="180"/>
+      <circ-port dir="out" pin="2530,310" x="270" y="400"/>
+      <circ-port dir="out" pin="2530,350" x="270" y="420"/>
+      <circ-port dir="out" pin="2530,390" x="270" y="200"/>
+      <circ-port dir="out" pin="2530,430" x="270" y="240"/>
+      <circ-port dir="out" pin="2530,470" x="270" y="380"/>
+      <circ-port dir="out" pin="2530,610" x="270" y="160"/>
+      <circ-port dir="out" pin="2530,690" x="270" y="220"/>
+      <circ-port dir="out" pin="2530,780" x="270" y="320"/>
+      <circ-port dir="out" pin="2530,870" x="270" y="100"/>
+      <circ-port dir="out" pin="2530,950" x="270" y="120"/>
     </appear>
     <comp lib="0" loc="(1000,620)" name="Tunnel">
       <a name="facing" val="east"/>
@@ -6770,6 +6051,22 @@ IR: Registro de instrucciones
       <a name="label" val="V0_11"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
+    <comp lib="0" loc="(2200,1210)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="salto"/>
+      <a name="labelfont" val="SansSerif plain 10"/>
+    </comp>
+    <comp lib="0" loc="(2200,1250)" name="Constant">
+      <a name="value" val="0x0"/>
+    </comp>
+    <comp lib="0" loc="(2200,1310)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="A_rs"/>
+      <a name="labelfont" val="SansSerif plain 10"/>
+    </comp>
+    <comp lib="0" loc="(2200,1350)" name="Constant">
+      <a name="value" val="0x0"/>
+    </comp>
     <comp lib="0" loc="(2200,1410)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="s_DECOD"/>
@@ -6824,21 +6121,15 @@ IR: Registro de instrucciones
     <comp lib="0" loc="(2200,1950)" name="Constant">
       <a name="value" val="0x0"/>
     </comp>
-    <comp lib="0" loc="(2200,1210)" name="Tunnel">
+    <comp lib="0" loc="(2260,1030)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="salto"/>
+      <a name="label" val="s_SALTAR"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
-    <comp lib="0" loc="(2200,1250)" name="Constant">
-      <a name="value" val="0x0"/>
-    </comp>
-    <comp lib="0" loc="(2200,1310)" name="Tunnel">
+    <comp lib="0" loc="(2260,1070)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="A_rs"/>
+      <a name="label" val="s_VOLVER"/>
       <a name="labelfont" val="SansSerif plain 10"/>
-    </comp>
-    <comp lib="0" loc="(2200,1350)" name="Constant">
-      <a name="value" val="0x0"/>
     </comp>
     <comp lib="0" loc="(2260,770)" name="Tunnel">
       <a name="facing" val="east"/>
@@ -6850,14 +6141,16 @@ IR: Registro de instrucciones
       <a name="label" val="s_LLAMAR"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
-    <comp lib="0" loc="(2260,1030)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="s_SALTAR"/>
-      <a name="labelfont" val="SansSerif plain 10"/>
-    </comp>
-    <comp lib="0" loc="(2260,1070)" name="Tunnel">
+    <comp lib="0" loc="(2280,1190)" name="Constant"/>
+    <comp lib="0" loc="(2280,1230)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="s_VOLVER"/>
+      <a name="labelfont" val="SansSerif plain 10"/>
+    </comp>
+    <comp lib="0" loc="(2280,1290)" name="Constant"/>
+    <comp lib="0" loc="(2280,1330)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ejec_desp"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
     <comp lib="0" loc="(2280,1390)" name="Constant"/>
@@ -6904,22 +6197,6 @@ IR: Registro de instrucciones
       <a name="label" val="s_LLAMAR"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
-    <comp lib="0" loc="(2280,890)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="beq"/>
-      <a name="labelfont" val="SansSerif plain 10"/>
-    </comp>
-    <comp lib="0" loc="(2280,970)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="bne"/>
-      <a name="labelfont" val="SansSerif plain 10"/>
-    </comp>
-    <comp lib="0" loc="(2280,1190)" name="Constant"/>
-    <comp lib="0" loc="(2280,1230)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="s_VOLVER"/>
-      <a name="labelfont" val="SansSerif plain 10"/>
-    </comp>
     <comp lib="0" loc="(2280,630)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="s_GUARDAR"/>
@@ -6930,20 +6207,14 @@ IR: Registro de instrucciones
       <a name="label" val="lbu"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
-    <comp lib="0" loc="(2280,1290)" name="Constant"/>
-    <comp lib="0" loc="(2280,1330)" name="Tunnel">
+    <comp lib="0" loc="(2280,890)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="ejec_desp"/>
+      <a name="label" val="beq"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
-    <comp lib="0" loc="(2350,750)" name="Tunnel">
+    <comp lib="0" loc="(2280,970)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="s_EJEC_R"/>
-      <a name="labelfont" val="SansSerif plain 10"/>
-    </comp>
-    <comp lib="0" loc="(2350,790)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="s_CARGAR"/>
+      <a name="label" val="bne"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
     <comp lib="0" loc="(2350,1010)" name="Tunnel">
@@ -6956,14 +6227,14 @@ IR: Registro de instrucciones
       <a name="label" val="s_LLAMAR"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
-    <comp lib="0" loc="(2370,850)" name="Tunnel">
+    <comp lib="0" loc="(2350,750)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="s_RAMA"/>
+      <a name="label" val="s_EJEC_R"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
-    <comp lib="0" loc="(2370,930)" name="Tunnel">
+    <comp lib="0" loc="(2350,790)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="s_RAMA"/>
+      <a name="label" val="s_CARGAR"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
     <comp lib="0" loc="(2370,590)" name="Tunnel">
@@ -6976,14 +6247,24 @@ IR: Registro de instrucciones
       <a name="label" val="lb"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
+    <comp lib="0" loc="(2370,850)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="s_RAMA"/>
+      <a name="labelfont" val="SansSerif plain 10"/>
+    </comp>
+    <comp lib="0" loc="(2370,930)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="s_RAMA"/>
+      <a name="labelfont" val="SansSerif plain 10"/>
+    </comp>
     <comp lib="0" loc="(2430,230)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="s_LEER"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
-    <comp lib="0" loc="(2430,470)" name="Tunnel">
+    <comp lib="0" loc="(2430,270)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="syscall"/>
+      <a name="label" val="s_GUARDAR"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
     <comp lib="0" loc="(2430,310)" name="Tunnel">
@@ -6996,11 +6277,6 @@ IR: Registro de instrucciones
       <a name="label" val="s_PARAR"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
-    <comp lib="0" loc="(2430,270)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="s_GUARDAR"/>
-      <a name="labelfont" val="SansSerif plain 10"/>
-    </comp>
     <comp lib="0" loc="(2430,390)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="sb"/>
@@ -7010,6 +6286,31 @@ IR: Registro de instrucciones
       <a name="facing" val="east"/>
       <a name="label" val="lbu"/>
       <a name="labelfont" val="SansSerif plain 10"/>
+    </comp>
+    <comp lib="0" loc="(2430,470)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="syscall"/>
+      <a name="labelfont" val="SansSerif plain 10"/>
+    </comp>
+    <comp lib="0" loc="(2530,1040)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="PC_Write"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(2530,1210)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="PC_Src"/>
+      <a name="type" val="output"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(2530,1310)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="ALU_SrcA"/>
+      <a name="type" val="output"/>
+      <a name="width" val="2"/>
     </comp>
     <comp lib="0" loc="(2530,1450)" name="Pin">
       <a name="appearance" val="classic"/>
@@ -7025,18 +6326,6 @@ IR: Registro de instrucciones
       <a name="type" val="output"/>
       <a name="width" val="3"/>
     </comp>
-    <comp lib="0" loc="(2530,780)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="Reg_Write"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(2530,230)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="IR_Write"/>
-      <a name="type" val="output"/>
-    </comp>
     <comp lib="0" loc="(2530,1810)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
@@ -7051,10 +6340,16 @@ IR: Registro de instrucciones
       <a name="type" val="output"/>
       <a name="width" val="2"/>
     </comp>
-    <comp lib="0" loc="(2530,470)" name="Pin">
+    <comp lib="0" loc="(2530,230)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
-      <a name="label" val="Syscall_Regs"/>
+      <a name="label" val="IR_Write"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(2530,270)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="MEM_WE"/>
       <a name="type" val="output"/>
     </comp>
     <comp lib="0" loc="(2530,310)" name="Pin">
@@ -7069,10 +6364,40 @@ IR: Registro de instrucciones
       <a name="label" val="HALT"/>
       <a name="type" val="output"/>
     </comp>
-    <comp lib="0" loc="(2530,1040)" name="Pin">
+    <comp lib="0" loc="(2530,390)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
-      <a name="label" val="PC_Write"/>
+      <a name="label" val="Store_Byte"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(2530,430)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Load_Unsigned"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(2530,470)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Syscall_Regs"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(2530,610)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="IorD"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(2530,690)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Load_Byte"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(2530,780)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Reg_Write"/>
       <a name="type" val="output"/>
     </comp>
     <comp lib="0" loc="(2530,870)" name="Pin">
@@ -7086,50 +6411,6 @@ IR: Registro de instrucciones
       <a name="facing" val="west"/>
       <a name="label" val="Branch_NE"/>
       <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(2530,1210)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="PC_Src"/>
-      <a name="type" val="output"/>
-      <a name="width" val="2"/>
-    </comp>
-    <comp lib="0" loc="(2530,610)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="IorD"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(2530,270)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="MEM_WE"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(2530,390)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="Store_Byte"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(2530,690)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="Load_Byte"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(2530,430)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="Load_Unsigned"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(2530,1310)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="ALU_SrcA"/>
-      <a name="type" val="output"/>
-      <a name="width" val="2"/>
     </comp>
     <comp lib="0" loc="(450,230)" name="Tunnel">
       <a name="facing" val="east"/>
@@ -7511,18 +6792,18 @@ IR: Registro de instrucciones
     <comp lib="1" loc="(1950,830)" name="AND Gate"/>
     <comp lib="1" loc="(1950,900)" name="AND Gate"/>
     <comp lib="1" loc="(1950,970)" name="AND Gate"/>
-    <comp lib="1" loc="(2430,780)" name="OR Gate">
+    <comp lib="1" loc="(2430,1040)" name="OR Gate">
       <a name="inputs" val="4"/>
       <a name="size" val="70"/>
     </comp>
-    <comp lib="1" loc="(2430,1040)" name="OR Gate">
+    <comp lib="1" loc="(2430,610)" name="OR Gate"/>
+    <comp lib="1" loc="(2430,690)" name="OR Gate"/>
+    <comp lib="1" loc="(2430,780)" name="OR Gate">
       <a name="inputs" val="4"/>
       <a name="size" val="70"/>
     </comp>
     <comp lib="1" loc="(2430,870)" name="AND Gate"/>
     <comp lib="1" loc="(2430,950)" name="AND Gate"/>
-    <comp lib="1" loc="(2430,610)" name="OR Gate"/>
-    <comp lib="1" loc="(2430,690)" name="OR Gate"/>
     <comp lib="1" loc="(620,1030)" name="OR Gate">
       <a name="inputs" val="3"/>
     </comp>
@@ -7547,18 +6828,18 @@ IR: Registro de instrucciones
       <a name="inputs" val="3"/>
     </comp>
     <comp lib="1" loc="(620,900)" name="OR Gate"/>
+    <comp lib="2" loc="(2430,1210)" name="Priority Encoder">
+      <a name="select" val="2"/>
+    </comp>
+    <comp lib="2" loc="(2430,1310)" name="Priority Encoder">
+      <a name="select" val="2"/>
+    </comp>
     <comp lib="2" loc="(2430,1450)" name="Priority Encoder"/>
     <comp lib="2" loc="(2430,1640)" name="Priority Encoder"/>
     <comp lib="2" loc="(2430,1810)" name="Priority Encoder">
       <a name="select" val="2"/>
     </comp>
     <comp lib="2" loc="(2430,1910)" name="Priority Encoder">
-      <a name="select" val="2"/>
-    </comp>
-    <comp lib="2" loc="(2430,1210)" name="Priority Encoder">
-      <a name="select" val="2"/>
-    </comp>
-    <comp lib="2" loc="(2430,1310)" name="Priority Encoder">
       <a name="select" val="2"/>
     </comp>
     <comp lib="5" loc="(1380,1080)" name="D Flip-Flop">
@@ -7670,10 +6951,70 @@ IR: Registro de instrucciones
       <a name="halign" val="left"/>
       <a name="text" val="5. SALIDAS"/>
     </comp>
+    <comp lib="7" loc="(2160,1140)" name="Text">
+      <a name="font" val="SansSerif bold 12"/>
+      <a name="halign" val="left"/>
+      <a name="text" val="C. CODIFICADORES DE PRIORIDAD"/>
+    </comp>
+    <comp lib="7" loc="(2160,1155)" name="Text">
+      <a name="font" val="SansSerif plain 11"/>
+      <a name="halign" val="left"/>
+      <a name="text" val="Sale el numero de la entrada activa mas alta; la entrada 0 vale siempre 1."/>
+    </comp>
     <comp lib="7" loc="(2160,130)" name="Text">
       <a name="font" val="SansSerif plain 11"/>
       <a name="halign" val="left"/>
       <a name="text" val="Hacia Datapath, Branch_Control y la placa"/>
+    </comp>
+    <comp lib="7" loc="(2160,180)" name="Text">
+      <a name="font" val="SansSerif bold 12"/>
+      <a name="halign" val="left"/>
+      <a name="text" val="A. CABLES DIRECTOS"/>
+    </comp>
+    <comp lib="7" loc="(2160,195)" name="Text">
+      <a name="font" val="SansSerif plain 11"/>
+      <a name="halign" val="left"/>
+      <a name="text" val="La salida es un estado (s_X) o una instruccion, sin puertas"/>
+    </comp>
+    <comp lib="7" loc="(2160,540)" name="Text">
+      <a name="font" val="SansSerif bold 12"/>
+      <a name="halign" val="left"/>
+      <a name="text" val="B. PUERTAS OR / AND"/>
+    </comp>
+    <comp lib="7" loc="(2160,555)" name="Text">
+      <a name="font" val="SansSerif plain 11"/>
+      <a name="halign" val="left"/>
+      <a name="text" val="Juntan varios estados, o un estado y una instruccion"/>
+    </comp>
+    <comp lib="7" loc="(2660,1200)" name="Text">
+      <a name="font" val="SansSerif plain 11"/>
+      <a name="halign" val="left"/>
+      <a name="text" val="00: resultado de la ALU"/>
+    </comp>
+    <comp lib="7" loc="(2660,1220)" name="Text">
+      <a name="font" val="SansSerif plain 11"/>
+      <a name="halign" val="left"/>
+      <a name="text" val="01: destino de j y jal"/>
+    </comp>
+    <comp lib="7" loc="(2660,1240)" name="Text">
+      <a name="font" val="SansSerif plain 11"/>
+      <a name="halign" val="left"/>
+      <a name="text" val="10: registro rs (jr)"/>
+    </comp>
+    <comp lib="7" loc="(2660,1300)" name="Text">
+      <a name="font" val="SansSerif plain 11"/>
+      <a name="halign" val="left"/>
+      <a name="text" val="00: PC"/>
+    </comp>
+    <comp lib="7" loc="(2660,1320)" name="Text">
+      <a name="font" val="SansSerif plain 11"/>
+      <a name="halign" val="left"/>
+      <a name="text" val="01: registro A (rs)"/>
+    </comp>
+    <comp lib="7" loc="(2660,1340)" name="Text">
+      <a name="font" val="SansSerif plain 11"/>
+      <a name="halign" val="left"/>
+      <a name="text" val="10: registro B (rt), para desplazar"/>
     </comp>
     <comp lib="7" loc="(2660,1420)" name="Text">
       <a name="font" val="SansSerif plain 11"/>
@@ -7779,36 +7120,6 @@ IR: Registro de instrucciones
       <a name="font" val="SansSerif plain 11"/>
       <a name="halign" val="left"/>
       <a name="text" val="10: PC (jal)"/>
-    </comp>
-    <comp lib="7" loc="(2660,1200)" name="Text">
-      <a name="font" val="SansSerif plain 11"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="00: resultado de la ALU"/>
-    </comp>
-    <comp lib="7" loc="(2660,1220)" name="Text">
-      <a name="font" val="SansSerif plain 11"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="01: destino de j y jal"/>
-    </comp>
-    <comp lib="7" loc="(2660,1240)" name="Text">
-      <a name="font" val="SansSerif plain 11"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="10: registro rs (jr)"/>
-    </comp>
-    <comp lib="7" loc="(2660,1300)" name="Text">
-      <a name="font" val="SansSerif plain 11"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="00: PC"/>
-    </comp>
-    <comp lib="7" loc="(2660,1320)" name="Text">
-      <a name="font" val="SansSerif plain 11"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="01: registro A (rs)"/>
-    </comp>
-    <comp lib="7" loc="(2660,1340)" name="Text">
-      <a name="font" val="SansSerif plain 11"/>
-      <a name="halign" val="left"/>
-      <a name="text" val="10: registro B (rt), para desplazar"/>
     </comp>
     <comp lib="7" loc="(360,110)" name="Text">
       <a name="font" val="SansSerif bold 14"/>
@@ -8307,6 +7618,10 @@ IR: Registro de instrucciones
     <wire from="(1950,830)" to="(1970,830)"/>
     <wire from="(1950,900)" to="(1970,900)"/>
     <wire from="(1950,970)" to="(1970,970)"/>
+    <wire from="(2200,1210)" to="(2390,1210)"/>
+    <wire from="(2200,1250)" to="(2380,1250)"/>
+    <wire from="(2200,1310)" to="(2390,1310)"/>
+    <wire from="(2200,1350)" to="(2380,1350)"/>
     <wire from="(2200,1410)" to="(2370,1410)"/>
     <wire from="(2200,1450)" to="(2390,1450)"/>
     <wire from="(2200,1490)" to="(2360,1490)"/>
@@ -8319,14 +7634,14 @@ IR: Registro de instrucciones
     <wire from="(2200,1850)" to="(2380,1850)"/>
     <wire from="(2200,1910)" to="(2390,1910)"/>
     <wire from="(2200,1950)" to="(2380,1950)"/>
-    <wire from="(2200,1210)" to="(2390,1210)"/>
-    <wire from="(2200,1250)" to="(2380,1250)"/>
-    <wire from="(2200,1310)" to="(2390,1310)"/>
-    <wire from="(2200,1350)" to="(2380,1350)"/>
-    <wire from="(2260,770)" to="(2360,770)"/>
-    <wire from="(2260,810)" to="(2360,810)"/>
     <wire from="(2260,1030)" to="(2360,1030)"/>
     <wire from="(2260,1070)" to="(2360,1070)"/>
+    <wire from="(2260,770)" to="(2360,770)"/>
+    <wire from="(2260,810)" to="(2360,810)"/>
+    <wire from="(2280,1190)" to="(2380,1190)"/>
+    <wire from="(2280,1230)" to="(2370,1230)"/>
+    <wire from="(2280,1290)" to="(2380,1290)"/>
+    <wire from="(2280,1330)" to="(2370,1330)"/>
     <wire from="(2280,1390)" to="(2380,1390)"/>
     <wire from="(2280,1430)" to="(2360,1430)"/>
     <wire from="(2280,1470)" to="(2350,1470)"/>
@@ -8339,22 +7654,18 @@ IR: Registro de instrucciones
     <wire from="(2280,1830)" to="(2370,1830)"/>
     <wire from="(2280,1890)" to="(2380,1890)"/>
     <wire from="(2280,1930)" to="(2370,1930)"/>
-    <wire from="(2280,890)" to="(2380,890)"/>
-    <wire from="(2280,970)" to="(2380,970)"/>
-    <wire from="(2280,1190)" to="(2380,1190)"/>
-    <wire from="(2280,1230)" to="(2370,1230)"/>
     <wire from="(2280,630)" to="(2380,630)"/>
     <wire from="(2280,710)" to="(2380,710)"/>
-    <wire from="(2280,1290)" to="(2380,1290)"/>
-    <wire from="(2280,1330)" to="(2370,1330)"/>
+    <wire from="(2280,890)" to="(2380,890)"/>
+    <wire from="(2280,970)" to="(2380,970)"/>
+    <wire from="(2350,1010)" to="(2360,1010)"/>
+    <wire from="(2350,1050)" to="(2360,1050)"/>
     <wire from="(2350,1460)" to="(2350,1470)"/>
     <wire from="(2350,1460)" to="(2390,1460)"/>
     <wire from="(2350,1650)" to="(2350,1660)"/>
     <wire from="(2350,1650)" to="(2390,1650)"/>
     <wire from="(2350,750)" to="(2360,750)"/>
     <wire from="(2350,790)" to="(2360,790)"/>
-    <wire from="(2350,1010)" to="(2360,1010)"/>
-    <wire from="(2350,1050)" to="(2360,1050)"/>
     <wire from="(2360,1430)" to="(2360,1440)"/>
     <wire from="(2360,1440)" to="(2390,1440)"/>
     <wire from="(2360,1470)" to="(2360,1490)"/>
@@ -8363,6 +7674,10 @@ IR: Registro de instrucciones
     <wire from="(2360,1630)" to="(2390,1630)"/>
     <wire from="(2360,1660)" to="(2360,1680)"/>
     <wire from="(2360,1660)" to="(2390,1660)"/>
+    <wire from="(2370,1220)" to="(2370,1230)"/>
+    <wire from="(2370,1220)" to="(2390,1220)"/>
+    <wire from="(2370,1320)" to="(2370,1330)"/>
+    <wire from="(2370,1320)" to="(2390,1320)"/>
     <wire from="(2370,1410)" to="(2370,1430)"/>
     <wire from="(2370,1430)" to="(2390,1430)"/>
     <wire from="(2370,1480)" to="(2370,1510)"/>
@@ -8375,14 +7690,18 @@ IR: Registro de instrucciones
     <wire from="(2370,1820)" to="(2390,1820)"/>
     <wire from="(2370,1920)" to="(2370,1930)"/>
     <wire from="(2370,1920)" to="(2390,1920)"/>
-    <wire from="(2370,850)" to="(2380,850)"/>
-    <wire from="(2370,930)" to="(2380,930)"/>
-    <wire from="(2370,1220)" to="(2370,1230)"/>
-    <wire from="(2370,1220)" to="(2390,1220)"/>
     <wire from="(2370,590)" to="(2380,590)"/>
     <wire from="(2370,670)" to="(2380,670)"/>
-    <wire from="(2370,1320)" to="(2370,1330)"/>
-    <wire from="(2370,1320)" to="(2390,1320)"/>
+    <wire from="(2370,850)" to="(2380,850)"/>
+    <wire from="(2370,930)" to="(2380,930)"/>
+    <wire from="(2380,1190)" to="(2380,1200)"/>
+    <wire from="(2380,1200)" to="(2390,1200)"/>
+    <wire from="(2380,1230)" to="(2380,1250)"/>
+    <wire from="(2380,1230)" to="(2390,1230)"/>
+    <wire from="(2380,1290)" to="(2380,1300)"/>
+    <wire from="(2380,1300)" to="(2390,1300)"/>
+    <wire from="(2380,1330)" to="(2380,1350)"/>
+    <wire from="(2380,1330)" to="(2390,1330)"/>
     <wire from="(2380,1390)" to="(2380,1420)"/>
     <wire from="(2380,1420)" to="(2390,1420)"/>
     <wire from="(2380,1490)" to="(2380,1530)"/>
@@ -8399,33 +7718,25 @@ IR: Registro de instrucciones
     <wire from="(2380,1900)" to="(2390,1900)"/>
     <wire from="(2380,1930)" to="(2380,1950)"/>
     <wire from="(2380,1930)" to="(2390,1930)"/>
-    <wire from="(2380,1190)" to="(2380,1200)"/>
-    <wire from="(2380,1200)" to="(2390,1200)"/>
-    <wire from="(2380,1230)" to="(2380,1250)"/>
-    <wire from="(2380,1230)" to="(2390,1230)"/>
-    <wire from="(2380,1290)" to="(2380,1300)"/>
-    <wire from="(2380,1300)" to="(2390,1300)"/>
-    <wire from="(2380,1330)" to="(2380,1350)"/>
-    <wire from="(2380,1330)" to="(2390,1330)"/>
+    <wire from="(2430,1040)" to="(2530,1040)"/>
+    <wire from="(2430,1210)" to="(2530,1210)"/>
+    <wire from="(2430,1310)" to="(2530,1310)"/>
     <wire from="(2430,1450)" to="(2530,1450)"/>
     <wire from="(2430,1640)" to="(2530,1640)"/>
-    <wire from="(2430,780)" to="(2530,780)"/>
-    <wire from="(2430,230)" to="(2530,230)"/>
     <wire from="(2430,1810)" to="(2530,1810)"/>
     <wire from="(2430,1910)" to="(2530,1910)"/>
-    <wire from="(2430,470)" to="(2530,470)"/>
+    <wire from="(2430,230)" to="(2530,230)"/>
+    <wire from="(2430,270)" to="(2530,270)"/>
     <wire from="(2430,310)" to="(2530,310)"/>
     <wire from="(2430,350)" to="(2530,350)"/>
-    <wire from="(2430,1040)" to="(2530,1040)"/>
+    <wire from="(2430,390)" to="(2530,390)"/>
+    <wire from="(2430,430)" to="(2530,430)"/>
+    <wire from="(2430,470)" to="(2530,470)"/>
+    <wire from="(2430,610)" to="(2530,610)"/>
+    <wire from="(2430,690)" to="(2530,690)"/>
+    <wire from="(2430,780)" to="(2530,780)"/>
     <wire from="(2430,870)" to="(2530,870)"/>
     <wire from="(2430,950)" to="(2530,950)"/>
-    <wire from="(2430,1210)" to="(2530,1210)"/>
-    <wire from="(2430,610)" to="(2530,610)"/>
-    <wire from="(2430,270)" to="(2530,270)"/>
-    <wire from="(2430,390)" to="(2530,390)"/>
-    <wire from="(2430,690)" to="(2530,690)"/>
-    <wire from="(2430,430)" to="(2530,430)"/>
-    <wire from="(2430,1310)" to="(2530,1310)"/>
     <wire from="(450,230)" to="(550,230)"/>
     <wire from="(450,270)" to="(550,270)"/>
     <wire from="(470,1030)" to="(570,1030)"/>
@@ -8493,36 +7804,6 @@ IR: Registro de instrucciones
     <wire from="(930,530)" to="(1030,530)"/>
     <wire from="(990,210)" to="(1010,210)"/>
     <wire from="(990,250)" to="(1000,250)"/>
-    <comp lib="7" loc="(2160,180)" name="Text">
-      <a name="text" val="A. CABLES DIRECTOS"/>
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-    </comp>
-    <comp lib="7" loc="(2160,198)" name="Text">
-      <a name="text" val="La salida es un estado (s_X) o una instruccion, sin puertas"/>
-      <a name="font" val="SansSerif plain 11"/>
-      <a name="halign" val="left"/>
-    </comp>
-    <comp lib="7" loc="(2160,540)" name="Text">
-      <a name="text" val="B. PUERTAS OR / AND"/>
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-    </comp>
-    <comp lib="7" loc="(2160,558)" name="Text">
-      <a name="text" val="Juntan varios estados, o un estado y una instruccion"/>
-      <a name="font" val="SansSerif plain 11"/>
-      <a name="halign" val="left"/>
-    </comp>
-    <comp lib="7" loc="(2160,1140)" name="Text">
-      <a name="text" val="C. CODIFICADORES DE PRIORIDAD"/>
-      <a name="font" val="SansSerif bold 12"/>
-      <a name="halign" val="left"/>
-    </comp>
-    <comp lib="7" loc="(2160,1158)" name="Text">
-      <a name="text" val="Sale el numero de la entrada activa mas alta; la entrada 0 vale siempre 1."/>
-      <a name="font" val="SansSerif plain 11"/>
-      <a name="halign" val="left"/>
-    </comp>
   </circuit>
   <circuit name="Branch_Control">
     <a name="appearance" val="logisim_evolution"/>
